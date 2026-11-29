@@ -1,0 +1,30 @@
+# Core Deep Learning & ML
+tensorflow>=2.16.0,<2.22.0
+keras>=3.0.0
+scikit-learn>=1.5.0
+numpy>=1.26.0
+pandas>=2.2.0
+
+# Computer Vision & Image Processing
+opencv-python>=4.9.0
+pillow>=10.2.0
+
+# Visualization
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Optional Object Detection
+ultralytics>=8.2.0
+
+# Web Application
+streamlit>=1.35.0
+
+# Utilities & Config
+PyYAML>=6.0.0
+psutil>=5.9.0
+
+# Notebooks & Testing
+jupyterlab>=4.0.0
+ipykernel>=6.29.0
+nbformat>=5.10.0
+pytest>=8.0.0

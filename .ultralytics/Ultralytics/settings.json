@@ -1,0 +1,19 @@
+{
+  "settings_version": "0.0.8",
+  "datasets_dir": "D:\\InternShip\\Labmentix\\task 2 Labmentix\\datasets",
+  "weights_dir": "weights",
+  "runs_dir": "runs",
+  "uuid": "207bd85ce7c5dbc40f7878d0a462f927dce0f31d0bea9143bf02806febe0919e",
+  "sync": true,
+  "api_key": "",
+  "openai_api_key": "",
+  "clearml": true,
+  "comet": true,
+  "dvc": true,
+  "mlflow": true,
+  "raytune": true,
+  "tensorboard": false,
+  "wandb": false,
+  "vscode_msg": true,
+  "openvino_msg": true
+}

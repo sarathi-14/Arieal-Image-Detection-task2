@@ -1,0 +1,7 @@
+{
+  "precision": 0.7373627621098595,
+  "recall": 0.674170197740113,
+  "mAP50": 0.7113333297764726,
+  "mAP50_95": 0.4218919339379025,
+  "weights_path": "D:\\InternShip\\Labmentix\\task 2 Labmentix\\models\\detection\\yolov8n_best.pt"
+}
