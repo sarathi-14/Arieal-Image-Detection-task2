@@ -1,4 +1,4 @@
 model_key,Model,Accuracy,Precision,Recall,F1-score,Training Time (s),Inference (ms/img),Model Size (MB)
-mobilenetv2,MobileNetV2,0.9907,1.0,0.9787,0.9892,365.26,43.59,11.07
-efficientnetb0,EfficientNetB0,0.986,0.9892,0.9787,0.984,468.63,91.09,18.15
-custom_cnn,Custom CNN,0.8186,0.8481,0.7128,0.7746,1473.98,17.72,4.9
+mobilenetv2,MobileNetV2,0.9907,1.0,0.9787,0.9892,365.26,33.69,11.07
+efficientnetb0,EfficientNetB0,0.986,0.9892,0.9787,0.984,468.63,43.51,18.15
+custom_cnn,Custom CNN,0.8186,0.8481,0.7128,0.7746,1473.98,17.5,4.9
